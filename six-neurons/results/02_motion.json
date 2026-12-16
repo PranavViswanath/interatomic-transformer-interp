@@ -3,27 +3,114 @@
   [
    0.0,
    0.0
+  ],
+  [
+   1.1602148176814226,
+   4.0519784949329924
+  ],
+  [
+   0.0772451392510608,
+   0.2569549185925158
+  ],
+  [
+   -0.3143579265796568,
+   7.713076176033837
+  ],
+  [
+   -0.3882206408007607,
+   5.970762659653025
   ]
  ],
- "note": "first drop only, four more starting points are running",
  "as trained": [
   {
-   "energy_eV": 0.5,
+   "energy_eV": 0.46781763580435864,
    "metals_within_2p4_A": [
-    1.73
+    1.72
    ],
-   "worst_energy_miss_eV": 0.0182
+   "worst_energy_miss_eV": 0.019375529115450263
+  },
+  {
+   "energy_eV": 6.857908462870107,
+   "metals_within_2p4_A": [
+    1.79
+   ],
+   "worst_energy_miss_eV": 0.016012011701388218
+  },
+  {
+   "energy_eV": 0.6228401465123881,
+   "metals_within_2p4_A": [
+    1.74
+   ],
+   "worst_energy_miss_eV": 0.018820559084971933
+  },
+  {
+   "energy_eV": 9.676278937378491,
+   "metals_within_2p4_A": [
+    1.93,
+    2.13,
+    2.19
+   ],
+   "worst_energy_miss_eV": 0.019346357163094297
+  },
+  {
+   "energy_eV": 9.748553709908428,
+   "metals_within_2p4_A": [
+    1.95,
+    2.13,
+    2.21
+   ],
+   "worst_energy_miss_eV": 0.019521182123348524
   }
  ],
  "six off": [
   {
-   "energy_eV": -5.29,
+   "energy_eV": -5.293042730615035,
    "metals_within_2p4_A": [
-    1.94,
+    1.95,
     2.0,
-    2.16
+    2.17
    ],
-   "worst_energy_miss_eV": 0.0103
+   "worst_energy_miss_eV": 0.010285012358934864
+  },
+  {
+   "energy_eV": -5.271483209925641,
+   "metals_within_2p4_A": [
+    1.96,
+    2.01,
+    2.03
+   ],
+   "worst_energy_miss_eV": 0.01576981202663319
+  },
+  {
+   "energy_eV": -5.321148200114692,
+   "metals_within_2p4_A": [
+    1.87,
+    2.06,
+    2.2
+   ],
+   "worst_energy_miss_eV": 0.019174697200639912
+  },
+  {
+   "energy_eV": -5.16571976344391,
+   "metals_within_2p4_A": [
+    2.07,
+    2.11,
+    2.11
+   ],
+   "worst_energy_miss_eV": 0.015786294960577152
+  },
+  {
+   "energy_eV": -5.18375408271762,
+   "metals_within_2p4_A": [
+    1.96,
+    1.96,
+    2.23
+   ],
+   "worst_energy_miss_eV": 0.019650981925693145
   }
- ]
+ ],
+ "added_by_the_six_eV": {
+  "on top": 5.938510894775391,
+  "hollow": 26.76328468322754
+ }
 }

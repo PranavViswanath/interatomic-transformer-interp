@@ -28,6 +28,7 @@ The new file loads in metatrain and upet like the original. It is the same check
 
 | | As trained | Six off | Control |
 |---|---|---|---|
+| Oxygen let go above molybdenum from five places, where it ends | on one atom (3) or forced between three (2), +0.5 to +9.8 eV | **in the hollow between three atoms every time, −5.2 to −5.3 eV** | |
 | Oxygen on seven +U metals, error against PBE | 23.3 eV | **2.7 eV** | 50 random sets of six leave 23.1 to 23.5 eV |
 | The four of those never used to pick the neurons (Cr, Co, Ni, Mo) | 24.3 eV | **2.9 eV** | |
 | Oxygen on 13 other metals | 0.61 eV | 0.61 eV | |
@@ -63,7 +64,7 @@ I also made the edit in the official PET code. Its energies change by the same a
 ## Reproduce
 
 ```bash
-bash run_all.sh      # about an hour on an 8 GB laptop GPU, versions in ENVIRONMENT.md
+bash run_all.sh      # a bit over an hour on an 8 GB laptop GPU, versions in ENVIRONMENT.md
 ```
 
 ```

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reproduce every number. About an hour on an 8 GB laptop GPU, nearly all of it in 02_motion.
+# Reproduce every number. A bit over an hour on an 8 GB laptop GPU, nearly all of it in 02_motion.
 set -euo pipefail
 cd "$(dirname "$0")"
 python fetch.py
