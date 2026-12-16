@@ -7,8 +7,8 @@ Animated explainer: https://claude.ai/artifact/1eUN8y2sZbFiYL3xWYHAZ3
 PET-OMat was trained on a database that follows the Materials Project's rule for the Hubbard U. Eight metals (V, Cr, Mn, Fe,
 Co, Ni, Mo, W) get a +U correction, but only when oxygen or fluorine is present. The model learned to detect this on its own.
 One attention head finds the oxygen, and six of the model's 3,072 hidden neurons fire if the atom is one of those metals.
-Each molybdenum atom that fires them adds about 5 eV, so an oxygen gets stuck on top of one atom instead of bonding to several.
-With the output weights of those six neurons set to zero, and no retraining, it moves into the hollow between three atoms.
+Each molybdenum atom that fires them adds about 5 eV, so an oxygen dropped above one atom
+gets stuck on top of it instead of bonding to several. With the output weights of those six neurons set to zero, and no retraining, it moves into the hollow between three atoms.
 [DFT puts it there too](https://www.osti.gov/biblio/949902).
 
 [Warford, Thiemann and Csányi](https://arxiv.org/abs/2601.21056) first showed that models trained on these labels push oxygen
@@ -53,7 +53,7 @@ I also made the edit in the official PET code. Its energies change by the same a
 
 ## What's left
 
-- **About 0.4 eV per metal atom is still there.** A wider set of 32 neurons brings it to 0.14 eV, but moves other materials by 2.5 meV per
+- **About 0.4 eV per metal atom is still there.** A wider set of 32 neurons brings it to 0.14 eV, but moves other materials by 2.7 meV per
   atom instead of 0.27. Next is a search that gets both.
 - **Iron, cobalt and nickel still hold oxygen too loosely.** Molybdenum, vanadium and tungsten are the closest to PBE.
 - **A few materials move more than the rest,** up to 23 meV per atom. Half of the top ten contain rhenium. Adding them to the materials a neuron has
