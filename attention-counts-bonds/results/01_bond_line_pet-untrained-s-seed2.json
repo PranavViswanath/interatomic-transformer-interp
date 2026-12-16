@@ -1,0 +1,11 @@
+{
+ "checkpoint": "pet-untrained-s-seed2",
+ "structures": 353,
+ "pairs": 303658,
+ "covalent_share": 0.11510317528271938,
+ "zone_pairs": 56669,
+ "bstar": null,
+ "auc_b": 0.753302493771183,
+ "auc_b_zone": 0.5784337317810228,
+ "auc_dist_zone": 0.9946624854591294
+}

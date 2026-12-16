@@ -1,0 +1,13 @@
+{
+ "checkpoint": "pet-mad-s-v1.6.0",
+ "structures": 353,
+ "pairs": 303658,
+ "covalent_share": 0.11510317528271938,
+ "zone_pairs": 56669,
+ "bstar": 0.08519866317510605,
+ "auc_b": 0.999992343543595,
+ "auc_b_zone": 0.9998375970829974,
+ "auc_dist_zone": 0.9946624854591294,
+ "balanced_accuracy": 0.9987859607002325,
+ "balanced_accuracy_zone": 0.9926265070227676
+}

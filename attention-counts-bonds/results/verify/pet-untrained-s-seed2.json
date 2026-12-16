@@ -1,0 +1,9 @@
+{
+ "name": "pet-untrained-s-seed2",
+ "structures": 17,
+ "worst_per_atom_raw": 1.3113021850585938e-06,
+ "scale": 2.724580592972954,
+ "scale_spread": 0.0021275812265506566,
+ "NL_ATT": 3,
+ "untrained_seed": 2
+}

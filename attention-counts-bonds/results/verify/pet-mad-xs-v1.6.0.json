@@ -1,0 +1,9 @@
+{
+ "name": "pet-mad-xs-v1.6.0",
+ "structures": 17,
+ "worst_per_atom_raw": 7.152557373046875e-07,
+ "scale": 2.7246193221993167,
+ "scale_spread": 0.00011844943944039343,
+ "NL_ATT": 2,
+ "untrained_seed": null
+}

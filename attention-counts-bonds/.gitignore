@@ -1,0 +1,5 @@
+checkpoints/*.ckpt
+data/*.xyz
+results/*_smoke.json
+smoke_logs/
+__pycache__/
