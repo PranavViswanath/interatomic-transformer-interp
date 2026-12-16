@@ -1,0 +1,29 @@
+{
+ "starts": [
+  [
+   0.0,
+   0.0
+  ]
+ ],
+ "note": "first drop only, four more starting points are running",
+ "as trained": [
+  {
+   "energy_eV": 0.5,
+   "metals_within_2p4_A": [
+    1.73
+   ],
+   "worst_energy_miss_eV": 0.0182
+  }
+ ],
+ "six off": [
+  {
+   "energy_eV": -5.29,
+   "metals_within_2p4_A": [
+    1.94,
+    2.0,
+    2.16
+   ],
+   "worst_energy_miss_eV": 0.0103
+  }
+ ]
+}

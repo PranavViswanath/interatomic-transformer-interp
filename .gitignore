@@ -1,5 +1,5 @@
 __pycache__/
 checkpoints/
 *.ckpt
-data/*.xyz
-data/*.parquet
+*.xyz
+*.parquet

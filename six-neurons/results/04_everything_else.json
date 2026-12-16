@@ -1,0 +1,68 @@
+{
+ "crystals, surfaces and molecules": {
+  "structures": 1275,
+  "median": 0.26619434356689453,
+  "p95": 3.1323981285095175,
+  "largest": 19.927215576171875
+ },
+ "small clusters": {
+  "structures": 41,
+  "median": 0.28705596923828125,
+  "p95": 4.386305809020996,
+  "largest": 22.860366821289062
+ },
+ "moved most": [
+  [
+   "Bi1O1Pd1",
+   "nanoclusters MAD",
+   22.9
+  ],
+  [
+   "Re6Tc4",
+   "3D-gopt Alexandria",
+   19.9
+  ],
+  [
+   "Re8W4",
+   "rattled MAD",
+   18.9
+  ],
+  [
+   "Y1Re2Ir1Os1",
+   "3D Alexandria",
+   17.6
+  ],
+  [
+   "Ag1Mo2Re1",
+   "3D Alexandria",
+   13.7
+  ],
+  [
+   "Re36Ru12C2H3",
+   "OC2020",
+   12.9
+  ],
+  [
+   "V6Mo8",
+   "3D-gopt Alexandria",
+   11.3
+  ],
+  [
+   "Cd1He1Mg1Ni2Pb1Ti1Zn1",
+   "randcomp MAD",
+   11.0
+  ],
+  [
+   "Mn1V1Ir2",
+   "MatBench",
+   10.3
+  ],
+  [
+   "Nb2Pd1",
+   "MatBench",
+   10.1
+  ]
+ ],
+ "share_under_1_meV": 0.8077507598784195,
+ "share_under_5_meV": 0.9764437689969605
+}
