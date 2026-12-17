@@ -1,5 +1,6 @@
 """Check the numbers in README.md and docs/index.html against results/."""
-import html, json, os, re
+import html, json, os, re, sys
+sys.stdout.reconfigure(encoding='utf-8')
 
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 find, motion, oxides, other, official = (json.load(open(f'results/{n}.json')) for n in ('01_find', '02_motion', '03_real_oxides', '04_everything_else', '05_official'))
