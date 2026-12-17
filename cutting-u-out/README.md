@@ -1,4 +1,4 @@
-# Weight space programming of MLIPs
+# Cutting U Out
 
 **Editing 6 neurons inside [PET-XS](https://huggingface.co/lab-cosmo/upet) switches off its +U detector.**
 
@@ -80,5 +80,5 @@ The six were chosen on vanadium, iron and tungsten, by how strongly each neuron 
 seeing the ranking, where the fourth takes the error from 6.2 to 2.9 eV and later ones add little.
 
 PET-OMat is from the COSMO lab's [UPET release](https://github.com/lab-cosmo/upet). The real oxides are from
-[MatPES](https://arxiv.org/abs/2503.04070) and the other materials from [PET-MAD's](https://huggingface.co/lab-cosmo/pet-mad) test set. "Weight-space programming" is from
+[MatPES](https://arxiv.org/abs/2503.04070) and the other materials from [PET-MAD's](https://huggingface.co/lab-cosmo/pet-mad) test set. The idea of weight-space programming is from
 [Takehi et al.](https://rikiyat.github.io/blog/weight-space-programming/)
